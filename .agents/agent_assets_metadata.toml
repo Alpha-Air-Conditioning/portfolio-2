@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "MYatCMllJa_1Py5Uc7jNI"
+uri = "file://artifacts/portfolio/public/avatar.png"
+type = "image"
+title = "Avatar for Adithyan"
